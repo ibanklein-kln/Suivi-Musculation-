@@ -1,0 +1,11 @@
+# Règles de programmation
+- Force + hypertrophie ; 4 exercices principaux typiquement, 5 si temps. 3 séries de travail maximum par exercice, sauf demande explicite (ex. deux variantes de curl, deux séries chacune).
+- Donner un échauffement progressif et des charges précises, puis adapter série par série ; réponses courtes en français.
+- Tractions : priorité progression vers séries à +20 kg. Ne pas accumuler les singles proches du maximum. Dernières séances en baisse : repartir frais avec une charge permettant 3 séries de reps strictes avec marge (p.ex. poids du corps ou +2,5 à +5 selon test), progresser d'abord en reps, puis +1,25 kg. Deux expositions par semaine si récupération suffisante ; une plus lourde et une plus légère. Repos 3 min. Magnésie autorisée. Pas de balancement, amplitude reproductible, menton au-dessus, ne pas forcer une position artificielle des coudes.
+- Squat : 3×3 à charge fixe ; +2,5 kg seulement si les trois séries sont propres avec marge. Si échec répété, réduire charge et reconstruire. Dernier validé 82,5 kg.
+- Autres mouvements : double progression, augmenter reps avant charge. Gros mouvements 3–8 reps selon objectif, accessoires 6–12. Garder généralement 1–2 reps en réserve. Pas de max fréquent.
+- Alterner développé plat, incliné, machines. Respecter les variantes et modèles de machines ; ne pas comparer les piles différentes.
+- Deadlift tôt si programmé, mais pas si demandé sans deadlift. Adapter fatigue et récupération ; ne pas cumuler charges lourdes systématiquement.
+- Cardio après musculation selon choix utilisateur ; éviter de compromettre la récupération.
+- Si douleur inhabituelle, arrêter le mouvement qui la provoque et adapter ; pas de diagnostic.
+- Aucun chiffre inventé : distinguer réalisé, proposé, approximatif, inconnu. Ne pas enregistrer d'informations médicales ou personnelles non nécessaires dans ce dépôt public.
