@@ -17,4 +17,9 @@ Reconstitution partielle à partir des échanges disponibles. × signifie charge
 - 13/12 : squat 82,5×3/3/3 ; tirage vertical autre machine 50×~7–8,55×8,60×4 (non comparable) ; DC haltères 28×3/3/3 ; curl debout 14×8/8/6 ; triceps autre poulie effectué, chiffres non retenus.
 - 14/12 : tractions +10×3/2 (3e non validée en S2),+5×4 ; incliné haltères 26×6/6/3 ; shoulder press 54×2,50×4/4 ; back extension réglage différent, résultat non comparable ; preacher 41×5,36×8.
 - 22/12 : tractions +5×1/1/1 ; chest press 59×6/6/7 ; shoulder press 50×5/5/6 ; curl classique/marteau alternés 14×~8/~8/~7/~7 (charge et reps incertaines).
-- 23/12 (en cours) : leg press 66 kg facile, reps non précisées ; 73 kg envisagé, résultat non confirmé.
+- 23/12 — Séance de musculation terminée.
+  - Presse, variante à préciser (jambes ou mollets) — 66 kg × ? facile, 73 kg × ~8, 100 kg × 3.
+  - Pec Fly annoncé, aucune série chiffrée confirmée.
+  - Biceps machine — 52 kg × ?, 59 kg × 8, 66 kg × 7. Modèle à préciser.
+  - Tirage unilatéral — 6 / 6 / 6. Les 36 kg par bras et le modèle Diverging Row sont déduits de la consigne et restent à confirmer.
+  - Triceps poulie — 14 kg × 12 / 11 / 10, soit 33 répétitions.
